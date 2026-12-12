@@ -79,6 +79,8 @@ macOS 13+ or iOS 16+, Swift 5.9+. No third-party dependencies.
 swift test
 ```
 
+Or open `CoreMLBench.xcodeproj` in Xcode; the project and the Swift package share the same Sources and Tests folders.
+
 Statistics, the seeded generator, input synthesis, runner behavior
 (including failure handling), and report rendering are covered.
 
